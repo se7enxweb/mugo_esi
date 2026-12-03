@@ -77,3 +77,5 @@ You must include the following code in your pagelayout in order to support ESI w
 {if is_set( $module_result.content_info.persistent_variable.surrogate )}
     {set_header_variable( 'Surrogate-Control', 'abc=ESI/1.0' )}
 {/if}
+
+**Official status:** Officially Approved for Exponential 6.

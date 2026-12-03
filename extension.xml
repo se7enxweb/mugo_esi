@@ -2,10 +2,19 @@
 <software>
     <metadata>
         <name>&lt;a href="http://www.mugo.ca"&gt;Mugo ESI&lt;/a&gt;</name>
-        <version>1.0</version>
+        <version>0.0.0.1</version>
+        <status>approved</status>
         <copyright>Copyright (C) 2013 &lt;a href="http://www.mugo.ca"&gt;Mugo Web&lt;/a&gt;</copyright>
         <license>GNU General Public License v2.0</license>
-        <software/>
+        <software>
+    <metadata>
+        <name>mugo_esi</name>
+        <version>0.0.0.0</version>
+        <copyright>Copyright (C) mugoweb; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/mugo_esi</info_url>
+    </metadata>
+</software>
     </metadata>
 
     <dependencies/>

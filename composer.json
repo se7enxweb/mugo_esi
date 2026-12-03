@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/mugo_esi",
+    "description": "Mugo ESI is a framework to enable you to embed ESI widgets into your eZ Publish 4.x / legacy website.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/mugo_esi",
+    "authors": [
+        {
+            "name": "mugoweb",
+            "homepage": "https://github.com/mugoweb",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/mugo_esi/issues",
+        "source": "https://github.com/se7enxweb/mugo_esi"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "mugo_esi",
+        "exponential-extension-name": "mugo_esi",
+        "ezpublish-legacy-extension-name": "mugo_esi"
+    }
+}
